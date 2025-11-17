@@ -1,0 +1,9 @@
+/* Variables */
+:root { --main:#3498db; --text:#222; }
+
+/* Demo CSS */
+body{font-family:Arial;margin:0;background:#f4f4f4;color:var(--text);}
+header{background:var(--main);color:white;padding:20px;}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.gallery img{width:100%;transition:0.3s;filter:grayscale(80%);}
+.gallery img:hover{transform:scale(1.05);filter:grayscale(0);opacity:0.9;}
